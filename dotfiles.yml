@@ -19,7 +19,8 @@
       - { brew: yazi }
       - { apt: python3, brew: python }
       - { apt: python3-venv, brew: python }
-      - { apt: nodejs, brew: node }
+      - { brew: node }
+      - { brew: npm }
       - { apt: vim, brew: vim }
       - { apt: zsh, brew: zsh }
       - { apt: tmux, brew: tmux }
