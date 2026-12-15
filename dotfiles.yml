@@ -16,7 +16,6 @@
       - { apt: ripgrep, brew: ripgrep }
       - { apt: fd-find, brew: fd }
       - { apt: btop, brew: btop }
-      - { brew: yazi }
       - { apt: python3, brew: python }
       - { apt: python3-venv, brew: python }
       - { brew: node }

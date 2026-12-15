@@ -25,8 +25,9 @@ source "$HOME/.local/share/dotfiles/zsh-history-substring-search/zsh-history-sub
 source "$HOME/.local/share/dotfiles/command-time/command-time.plugin.zsh"
 source "$HOME/.local/share/dotfiles/zsh-just-let-me-edit-my-files/zsh-just-let-me-edit-my-files.plugin.zsh"
 
-alias ai='aichat'
+alias rp='realpath'
 alias oc='opencode'
+alias occ='opencode --continue'
 alias p3='type p3; python3'
 alias pv='type pv; p3 -m venv .venv && . .venv/bin/activate'
 alias space='lsblk -e7 -o NAME,TYPE,SIZE,FSAVAIL,MOUNTPOINTS'
@@ -144,7 +145,7 @@ prompt() {
 }
 
 bak() {
-  cp "$1" "$1".bak
+  cp -r "$1" "$1".bak
 }
 
 bat() {
